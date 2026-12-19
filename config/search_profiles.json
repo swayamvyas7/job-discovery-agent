@@ -1,0 +1,185 @@
+{
+  "active_profile": "india_non_technical_mid_entry",
+  "profiles": {
+    "india_non_technical_mid_entry": {
+      "name": "India Non-Technical Roles (Entry to Mid Level)",
+      "description": "Comprehensive discovery of non-technical positions across HR, Operations, Business Development, Customer Support, Marketing, and Administration in India.",
+      "enabled": true,
+      "categories": [
+        {
+          "category": "Human Resources & Talent Acquisition",
+          "keywords": [
+            "HR Executive",
+            "Human Resources Associate",
+            "HR Generalist",
+            "Talent Acquisition Coordinator",
+            "Recruitment Specialist",
+            "People Operations Associate",
+            "HR Operations Specialist"
+          ],
+          "synonyms": [
+            "HR Specialist",
+            "People Partner",
+            "HR Officer",
+            "Talent Sourcing Specialist"
+          ]
+        },
+        {
+          "category": "Operations & Business Operations",
+          "keywords": [
+            "Operations Associate",
+            "Business Operations Coordinator",
+            "Operations Executive",
+            "Admin Operations Specialist",
+            "Process Associate",
+            "Facilities Coordinator"
+          ],
+          "synonyms": [
+            "BizOps Associate",
+            "Service Operations Executive",
+            "Office Operations Coordinator"
+          ]
+        },
+        {
+          "category": "Sales & Business Development",
+          "keywords": [
+            "Business Development Associate",
+            "Inside Sales Executive",
+            "Account Executive",
+            "Sales Coordinator",
+            "Client Relationship Associate"
+          ],
+          "synonyms": [
+            "Lead Generation Specialist",
+            "Customer Acquisition Associate",
+            "BDR"
+          ]
+        },
+        {
+          "category": "Customer Support & Success",
+          "keywords": [
+            "Customer Success Associate",
+            "Customer Support Specialist",
+            "Client Support Executive",
+            "Helpdesk Coordinator",
+            "Customer Experience Specialist"
+          ],
+          "synonyms": [
+            "Client Relationship Executive",
+            "Customer Care Executive",
+            "Account Support Associate"
+          ]
+        },
+        {
+          "category": "Marketing & Communications",
+          "keywords": [
+            "Marketing Associate",
+            "Digital Marketing Executive",
+            "Social Media Coordinator",
+            "Content Marketing Associate",
+            "Communications Specialist"
+          ],
+          "synonyms": [
+            "Brand Marketing Associate",
+            "Community Coordinator",
+            "Social Media Specialist"
+          ]
+        },
+        {
+          "category": "Administration & Executive Support",
+          "keywords": [
+            "Executive Assistant",
+            "Administrative Assistant",
+            "Office Administrator",
+            "Program Coordinator",
+            "Project Coordinator"
+          ],
+          "synonyms": [
+            "EA to Leadership",
+            "Operations Coordinator",
+            "Management Assistant"
+          ]
+        },
+        {
+          "category": "Finance & Accounting",
+          "keywords": [
+            "Accounts Executive",
+            "Finance Associate",
+            "Junior Accountant",
+            "Billing Specialist",
+            "Financial Operations Associate"
+          ],
+          "synonyms": [
+            "AR AP Specialist",
+            "Accounts Assistant",
+            "Billing Executive"
+          ]
+        }
+      ],
+      "locations": [
+        "Mumbai",
+        "Bengaluru",
+        "Delhi NCR",
+        "Gurugram",
+        "Noida",
+        "Pune",
+        "Hyderabad",
+        "Remote"
+      ],
+      "countries": ["India"],
+      "work_modes": ["remote", "hybrid", "onsite"],
+      "employment_types": ["full-time", "contract"],
+      "experience_range": {
+        "min_years": 0,
+        "max_years": 5
+      },
+      "salary_preferences": {
+        "min_amount": 300000,
+        "max_amount": 1500000,
+        "currency": "INR"
+      },
+      "excluded_keywords": [
+        "Software Engineer",
+        "Full Stack",
+        "Backend Developer",
+        "Frontend Developer",
+        "Python Developer",
+        "Java Developer",
+        "React",
+        "DevOps",
+        "Cloud Architect",
+        "Data Scientist",
+        "Machine Learning",
+        "Firmware",
+        "QA Automation",
+        "Tech Lead",
+        "Embedded Engineer",
+        "Solutions Architect",
+        "Kubernetes",
+        "Golang",
+        "Node.js",
+        "C++ Developer"
+      ],
+      "preferred_companies": [],
+      "excluded_companies": [
+        "Revature",
+        "Staffing Scam Agency"
+      ],
+      "sources": [
+        "linkedin",
+        "indeed",
+        "naukri",
+        "glassdoor",
+        "google",
+        "bayt",
+        "greenhouse",
+        "lever",
+        "ashby"
+      ],
+      "search_frequency": "daily",
+      "min_relevance_score": 0.6,
+      "max_results_per_category": 20,
+      "hours_old": 168
+    }
+  }
+}

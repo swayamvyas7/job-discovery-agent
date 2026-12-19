@@ -1,0 +1,101 @@
+{
+  "description": "Configurable company and ATS board registry. The system queries these official ATS APIs directly and dynamically discovers new boards through OpenClaw search.",
+  "greenhouse": [
+    {
+      "name": "Cloudflare",
+      "board_token": "cloudflare",
+      "locations": ["India", "Remote", "APAC"],
+      "categories": ["Sales", "People", "Marketing", "Customer Success"]
+    },
+    {
+      "name": "Stripe",
+      "board_token": "stripe",
+      "locations": ["India", "Remote", "Bengaluru", "APAC"],
+      "categories": ["Sales", "People", "Operations", "Risk"]
+    },
+    {
+      "name": "Reddit",
+      "board_token": "reddit",
+      "locations": ["Remote", "India", "International"],
+      "categories": ["Community", "Operations", "Marketing"]
+    },
+    {
+      "name": "DoorDash",
+      "board_token": "doordash",
+      "locations": ["Remote", "International"],
+      "categories": ["Operations", "Strategy", "Customer Experience"]
+    },
+    {
+      "name": "Instacart",
+      "board_token": "instacart",
+      "locations": ["Remote", "International"],
+      "categories": ["Operations", "Customer Care"]
+    },
+    {
+      "name": "Canonical",
+      "board_token": "canonical",
+      "locations": ["Remote", "India", "EMEA"],
+      "categories": ["Operations", "Sales", "HR", "Marketing"]
+    }
+  ],
+  "lever": [
+    {
+      "name": "Spotify",
+      "company_slug": "spotify",
+      "locations": ["India", "Mumbai", "Remote"],
+      "categories": ["Sales", "Marketing", "People"]
+    },
+    {
+      "name": "Palantir",
+      "company_slug": "palantir",
+      "locations": ["International", "Remote"],
+      "categories": ["Operations", "Sales", "Recruiting"]
+    },
+    {
+      "name": "Brex",
+      "company_slug": "brex",
+      "locations": ["Remote", "International"],
+      "categories": ["Operations", "Customer Success", "Sales"]
+    },
+    {
+      "name": "Deliveroo",
+      "company_slug": "deliveroo",
+      "locations": ["International", "Remote"],
+      "categories": ["Operations", "Commercial"]
+    }
+  ],
+  "ashby": [
+    {
+      "name": "Linear",
+      "board_name": "linear",
+      "locations": ["Remote", "APAC", "Global"],
+      "categories": ["Customer Support", "Operations", "Sales"]
+    },
+    {
+      "name": "Ramp",
+      "board_name": "ramp",
+      "locations": ["Remote", "Global"],
+      "categories": ["Operations", "Customer Experience", "Marketing"]
+    },
+    {
+      "name": "Perplexity",
+      "board_name": "perplexity",
+      "locations": ["Remote", "International"],
+      "categories": ["Operations", "Communications", "Marketing"]
+    },
+    {
+      "name": "Retool",
+      "board_name": "retool",
+      "locations": ["Remote", "APAC"],
+      "categories": ["Operations", "Customer Success", "Sales"]
+    }
+  ],
+  "discovery_rules": {
+    "auto_discover": true,
+    "detect_patterns": [
+      "boards.greenhouse.io/{board}",
+      "jobs.lever.co/{company}",
+      "jobs.ashbyhq.com/{board}"
+    ]
+  }
+}

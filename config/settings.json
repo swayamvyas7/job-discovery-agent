@@ -1,0 +1,47 @@
+{
+  "app_name": "Job Discovery Agent",
+  "version": "1.0.0",
+  "environment": "development",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "cors_origins": ["http://localhost:3000", "http://127.0.0.1:3000", "http://127.0.0.1:8000", "http://127.0.0.1:18789"]
+  },
+  "database": {
+    "url": "sqlite:///./data/jobs.db",
+    "echo": false
+  },
+  "search": {
+    "default_results_wanted": 25,
+    "max_results_per_source": 50,
+    "hours_old": 168,
+    "country_indeed": "india",
+    "request_timeout_seconds": 15,
+    "max_retries": 3,
+    "retry_backoff_factor": 1.5,
+    "rate_limit_delay_seconds": 2.0
+  },
+  "verification": {
+    "enabled": true,
+    "timeout_seconds": 8,
+    "recheck_interval_days": 3,
+    "batch_size": 20
+  },
+  "export": {
+    "excel_path": "./exports/job_tracker.xlsx",
+    "include_sheets": [
+      "All Jobs",
+      "New Jobs",
+      "Application Tracker",
+      "Search History",
+      "Source Health"
+    ],
+    "new_jobs_threshold_days": 2
+  },
+  "logging": {
+    "level": "INFO",
+    "file_path": "./logs/app.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  }
+}

@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environment and sensitive files
+.env
+.env.local
+*.pem
+*.key
+*.token
+
+# Local storage and generated files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.csv
+data/agent_inbox/
+exports/*.xlsx
+logs/*.log
+*.log
+
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Test files
+test_jobs.csv
+openclaw/workspace/skills/
